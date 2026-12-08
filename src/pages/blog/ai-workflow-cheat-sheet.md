@@ -5,6 +5,19 @@ description: The gap between "experimenting with AI" and "using AI" is simpler t
 pubDate: 2026-12-08T12:00:00.000Z
 ---
 
+**TL;DR** — Stop tinkering. Here's the whole thing in 30 minutes:
+
+1. **Audit** your last five days for recurring tedious work (5 min)
+2. **Map** how you currently do the one task you picked (5 min)
+3. **Prompt** Claude or ChatGPT with real inputs, not a demo (10 min)
+4. **Extract** a reusable recipe from whatever it gives you (5 min)
+5. **Use it** three times before changing a single thing
+6. **Earn** integrations and automation by hitting actual limits first
+
+A boring little workflow that makes your Tuesday easier is a very good outcome.
+
+---
+
 Marily Nika published something this week that cuts through the noise better than most AI productivity advice I read.
 
 The piece is called ["Stop building AI workflows. Start using them."](https://marily.substack.com/p/stop-building-ai-workflows-start) The title is the whole argument. But the cheat sheet buried in it is worth pulling out.
