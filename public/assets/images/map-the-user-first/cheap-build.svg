@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="520" fill="#131d33"/>
+<text x="48" y="82" font-size="34" font-weight="800" fill="#e8eefc">Building it</text>
+<text x="48" y="137" font-size="26" fill="#8a97b4">Before</text><rect x="170" y="110" width="582" height="36" rx="6" fill="#2a3759"/>
+<text x="48" y="191" font-size="26" fill="#8a97b4">Now</text><rect x="170" y="164" width="74" height="36" rx="6" fill="#ffd84a"/>
+<text x="48" y="292" font-size="34" font-weight="800" fill="#e8eefc">Knowing who it is for</text>
+<text x="48" y="347" font-size="26" fill="#8a97b4">Before</text><rect x="170" y="320" width="345" height="36" rx="6" fill="#2a3759"/>
+<text x="48" y="401" font-size="26" fill="#8a97b4">Now</text><rect x="170" y="374" width="345" height="36" rx="6" fill="#ffd84a"/>
+<text x="48" y="474" font-size="26" fill="#8a97b4">Not measured. Just the shape of the change.</text>
+</svg>
