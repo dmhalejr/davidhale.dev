@@ -74,7 +74,7 @@ Three things he said about it changed how I think about my own work.
 
 This takes about twenty minutes. Use paper, a doc or your agent. Do it before the first prompt that says "build."
 
-**Warm up, once.** This comes from chapter four of Patton's book. Write down everything you did this morning from waking up to sitting down to work, one step per card. Lay the cards out left to right. Break one step into smaller ones. Mark where it went badly. Now move the cards around until they tell the story of your best morning. That is all mapping is.
+**Warm up, once.** This comes from chapter five of Patton's book. Write down everything you did this morning from waking up to sitting down to work, one step per card. Lay the cards out left to right. Break one step into smaller ones. Mark where it went badly. Now move the cards around until they tell the story of your best morning. That is all mapping is.
 
 **Then map the real thing.**
 
