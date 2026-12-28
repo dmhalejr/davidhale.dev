@@ -64,9 +64,27 @@ const ProjectList = (props: IProjectListProps) => {
                 )}
               </Heading>
 
+              {project.problem && (
+                <p className="mt-3 leading-relaxed text-ink">
+                  <span className="mr-2 text-xs font-semibold uppercase tracking-widest text-mist">
+                    Problem
+                  </span>
+                  {project.problem}
+                </p>
+              )}
+
               <p className="mt-2 leading-relaxed text-mist">
                 {project.description}
               </p>
+
+              {project.result && (
+                <p className="mt-3 leading-relaxed text-ink">
+                  <span className="mr-2 text-xs font-semibold uppercase tracking-widest text-bolt">
+                    Result
+                  </span>
+                  {project.result}
+                </p>
+              )}
 
               <ul className="mt-auto flex flex-wrap gap-2 pt-6">
                 {project.tags.map((tag) => (
