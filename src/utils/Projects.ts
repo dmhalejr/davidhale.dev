@@ -18,7 +18,7 @@ export const projects: ProjectItem[] = [
     problem:
       'Homeschool co-ops need fair registration: families in order, seats held while they pay, and teachers paid on time.',
     description:
-      'Registration software for homeschool co-ops. Families get a fair turn in line, seats are held while they pay, and waitlists, monthly payment plans and direct teacher payouts through Stripe run in one place.',
+      'Registration software for homeschool co-ops. Waitlists, monthly payment plans and direct teacher payouts through Stripe run in one place.',
     href: 'https://timberclove.com',
     status: 'Live',
     tags: ['Next.js', 'TypeScript', 'Stripe', 'Prisma'],
