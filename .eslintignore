@@ -2,3 +2,5 @@ node_modules
 dist
 src/env.d.ts
 tailwind.config.js
+commitlint.config.js
+lint-staged.config.js
