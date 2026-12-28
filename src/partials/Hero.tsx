@@ -15,17 +15,16 @@ const Hero = () => (
           </p>
           <h1 className="text-[clamp(1.75rem,9.5vw,3.75rem)] font-black leading-none tracking-tighter md:text-5xl lg:text-7xl">
             <span className="rise block">AI agents</span>
-            <span className="rise block [--d:120ms]">that ship code</span>
+            <span className="rise block [--d:120ms]">for work where</span>
             <span className="rise strike block text-bolt [--d:240ms]">
-              you can trust.
+              mistakes are expensive.
             </span>
           </h1>
 
           <p className="rise mt-8 max-w-xl text-lg leading-relaxed text-mist [--d:420ms]">
-            I build AI agents that take the busywork off your team: the
-            tickets, the reviews, the jobs nobody was hired to do. They work
-            inside the tools you already use, and a person approves everything
-            they ship.
+            I’m David Hale, a senior backend engineer in healthcare software. I
+            started in QA, finding what breaks. Now I build AI agents that take
+            routine work off teams, with a person approving what they ship.
           </p>
 
           <div className="rise mt-8 flex flex-wrap gap-3 [--d:540ms]">

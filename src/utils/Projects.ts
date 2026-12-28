@@ -1,6 +1,9 @@
 export type ProjectItem = {
   name: string;
   description: string;
+  // Both optional; each shows on the card only when filled in.
+  problem?: string;
+  result?: string;
   tags: string[];
   // Omit for work that has no public link yet.
   href?: string;
@@ -12,6 +15,8 @@ export type ProjectItem = {
 export const projects: ProjectItem[] = [
   {
     name: 'Timberclove',
+    problem:
+      'Homeschool co-ops need fair registration: families in order, seats held while they pay, and teachers paid on time.',
     description:
       'Registration software for homeschool co-ops. Families get a fair turn in line, seats are held while they pay, and waitlists, monthly payment plans and direct teacher payouts through Stripe run in one place.',
     href: 'https://timberclove.com',
@@ -24,17 +29,6 @@ export const projects: ProjectItem[] = [
       'An AI-powered AAC board generator for printable and digital communication boards. Communication is a human right, not a premium feature.',
     status: 'In development',
     tags: ['AI', 'AAC', 'Accessibility'],
-  },
-  {
-    name: 'git-greener',
-    description:
-      'A CLI tool to bring your GitHub contribution graph with you. Replays commit history with preserved dates across repositories, transferring metadata only.',
-    href: 'https://github.com/dmhalejr/greener',
-    tags: ['Node.js', 'TypeScript', 'CLI', 'Open source'],
-    img: {
-      src: '/assets/images/git-greener-cover.png',
-      alt: 'git-greener CLI tool',
-    },
   },
   {
     name: 'health-types',
